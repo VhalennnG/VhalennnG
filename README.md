@@ -1,61 +1,32 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img src="./assets/header-light.svg" alt="Vhalentino Gamgenora. AI engineer, computer vision, ERP systems." width="100%">
-</picture>
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Vhalen_G. A huge moon above misty mountains, with an observatory and an astronaut at a telescope.">
+</p>
 
-I build AI agents, computer vision systems, and ERP platforms that have to survive production. I'm a self-taught engineer based in Indonesia. I started in competitive programming, spent years building backend and ERP software, and now work mostly on LLMs, RAG pipelines, and vision models.
+I build AI agents, computer vision systems, and ERP platforms that have to survive production. I'm a self-taught engineer based in Indonesia. I started in competitive programming and now work mostly on LLMs, RAG pipelines, and vision models.
 
-[**Portfolio**](https://vhalentinogamgenora.space) · [LinkedIn](https://www.linkedin.com/in/vhalentino-gamgenora) · [Email](mailto:vhalentinog@gmail.com) · [Telegram](https://t.me/Vhalen_G) · [Discord](https://discord.com/users/688687260148957185) · [LeetCode](https://leetcode.com/u/Vhalen_G)
+[Portfolio](https://vhalentinogamgenora.space) · [LinkedIn](https://www.linkedin.com/in/vhalentino-gamgenora) · [Email](mailto:vhalentinog@gmail.com) · [Telegram](https://t.me/Vhalen_G) · [Discord](https://discord.com/users/688687260148957185) · [LeetCode](https://leetcode.com/u/Vhalen_G)
 
-## Selected projects
+<a href="https://github.com/VhalennnG/arc43"><img src="./assets/arc43.svg" width="100%" alt="arc43. Reads your documents and fills in the form. The LLM runs on your own machine, so nothing leaves it."></a>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/VhalennnG/arc43">arc43</a></h3>
-      <p>Fills blank PDF, Word, and Excel forms from your own documents, fully offline. Reads scans with Apple Vision OCR, then matches fields with a local LLM, loading models one at a time to fit in 8 GB of RAM.</p>
-      <p><code>Python</code> <code>FastAPI</code> <code>llama.cpp</code> <code>HTMX</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/VhalennnG/liveness-minifasnet">liveness-minifasnet</a></h3>
-      <p>Tells a real face from a printed photo, a phone screen, or a mask. RetinaFace finds every face in the frame, then two MiniFASNet models score each one and the results are combined.</p>
-      <p><code>Python</code> <code>OpenCV</code> <code>ONNX Runtime</code> <code>FastAPI</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/VhalennnG/iris-recog">iris-recog</a></h3>
-      <p>Iris recognition built from classical signal processing: segment the iris, unwrap it to polar coordinates, encode the texture with Log-Gabor filters, and match codes by Hamming distance.</p>
-      <p><code>Python</code> <code>OpenCV</code> <code>NumPy</code> <code>SciPy</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/VhalennnG/hris-be-orchestrator">HRIS microservices</a></h3>
-      <p>Employee and org-chart platform split into a gateway, <a href="https://github.com/VhalennnG/hris-be-auth">auth</a>, <a href="https://github.com/VhalennnG/hris-be-core">core</a>, and <a href="https://github.com/VhalennnG/hris-fe">web app</a>. RS256 tokens are verified at the gateway, and recursive SQL blocks circular reporting lines.</p>
-      <p><code>Node.js</code> <code>Express</code> <code>PostgreSQL</code> <code>Next.js</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/VhalennnG/bonappetit-flow">bonappetit-flow</a></h3>
-      <p>Restaurant order tracking with a C++20 backend and an animated floor plan, where orders move from the queue to the stove to the table. <a href="https://bonappetit-flow.onrender.com/">Try the live demo</a>.</p>
-      <p><code>C++20</code> <code>Drogon</code> <code>React</code> <code>Docker</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/VhalennnG/newton-gravity-engine">newton-gravity-engine</a></h3>
-      <p>An N-body gravity simulator in the browser. The physics is C++ compiled to WebAssembly with a spatial grid for up to 5,000 particles, drawn in WebGL.</p>
-      <p><code>C++17</code> <code>WebAssembly</code> <code>WebGL</code> <code>Next.js</code></p>
-    </td>
-  </tr>
-</table>
+<a href="https://github.com/VhalennnG/liveness-minifasnet"><img src="./assets/liveness.svg" width="100%" alt="liveness-minifasnet. Tells a living face from its copy on paper or a screen. Two models score every face."></a>
+
+<a href="https://github.com/VhalennnG/iris-recog"><img src="./assets/iris.svg" width="100%" alt="iris-recog. Unwraps an iris into a ribbon, encodes it with Log-Gabor filters, and matches the code by Hamming distance."></a>
+
+<a href="https://github.com/VhalennnG/hris-be-orchestrator"><img src="./assets/hris.svg" width="100%" alt="HRIS microservices. Maps who reports to whom. Recursive SQL stops any line from looping back."></a>
+
+HRIS repos: [gateway](https://github.com/VhalennnG/hris-be-orchestrator) · [auth](https://github.com/VhalennnG/hris-be-auth) · [core](https://github.com/VhalennnG/hris-be-core) · [web app](https://github.com/VhalennnG/hris-fe)
+
+<a href="https://github.com/VhalennnG/bonappetit-flow"><img src="./assets/bonappetit.svg" width="100%" alt="bonappetit-flow. Orders travel from kitchen to table on a C++20 backend."></a>
+
+bonappetit-flow: [try the live demo](https://bonappetit-flow.onrender.com/) · [web interface](https://github.com/VhalennnG/bonappetit-flow-interface)
+
+<a href="https://github.com/VhalennnG/newton-gravity-engine"><img src="./assets/gravity.svg" width="100%" alt="newton-gravity-engine. Up to 5,000 particles pulling on each other in the browser, in C++ compiled to WebAssembly."></a>
 
 ## In production
 
-| When | What | Role |
-| :--- | :--- | :--- |
-| Dec 2025 – Apr 2026 | **Oriskin**: WhatsApp assistant for a multi-branch beauty clinic that answers questions, recommends treatments, and books appointments | Agentic AI engineer |
-| Nov 2024 – Nov 2025 | [**Medibook**](https://www.medital.id/medibook/): clinic management and medical records with HL7 FHIR, plus [**Medital**](https://www.medital.id/), the patient app for booking and consultations | Backend engineer |
-| Nov 2024 – Nov 2025 | **iDempiere**: the core ERP behind both healthcare products | ERP architect and backend developer |
-| Jan 2023 – Jan 2024 | **ERPNext**: finance, procurement, and resource planning | ERP developer |
+- **Oriskin**, agentic AI engineer. A WhatsApp assistant that books clinic appointments.
+- [**Medibook**](https://www.medital.id/medibook/) and [**Medital**](https://www.medital.id/), backend engineer. Clinic management, medical records, and patient booking.
+- **iDempiere and ERPNext**, ERP developer. Finance, procurement, and healthcare operations.
 
 ## Stack
 
@@ -114,9 +85,3 @@ I build AI agents, computer vision systems, and ERP platforms that have to survi
 ![NGINX](https://img.shields.io/badge/NGINX-24292f?style=flat-square&logo=nginx&logoColor=009639)
 ![Prometheus](https://img.shields.io/badge/Prometheus-24292f?style=flat-square&logo=prometheus&logoColor=E6522C)
 ![Grafana](https://img.shields.io/badge/Grafana-24292f?style=flat-square&logo=grafana&logoColor=F46800)
-
----
-
-Away from the keyboard: cyberpunk art, mystery and crime films, classical music, cinematography, and travel.
-
-![Profile views](https://komarev.com/ghpvc/?username=VhalennnG&label=profile+views&style=flat-square&color=c4206a)
