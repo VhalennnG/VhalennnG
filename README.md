@@ -1,231 +1,122 @@
-<h2> Hello, <a href="https://vhalentinogamgenora.com/">Vhalen</a> here <img src="https://github.com/VhalennnG/VhalennnG/blob/main/images/hello.gif" height="29px" ></h2>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img src="./assets/header-light.svg" alt="Vhalentino Gamgenora. AI engineer, computer vision, ERP systems." width="100%">
+</picture>
 
-[![Github Badge](https://img.shields.io/badge/-Github-9B9B9B?style=flat&logo=Github&logoColor=white&link=https://github.com/VhalennnG)](https://github.com/VhalennnG)
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/vhalentino-gamgenora-0b701a221)](https://www.linkedin.com/in/vhalentino-gamgenora-0b701a221)
-[![Gmail Badge](https://img.shields.io/badge/-Gmail-d14836?style=flat&logo=Gmail&logoColor=white&link=mailto:vhalentinog@gmail.com)](mailto:vhalentinog@gmail.com)
-[![Telegram Badge](https://img.shields.io/badge/-Telegram-26A5E4?style=flat&logo=Telegram&logoColor=white&link=https://t.me/Vhalen_G)](https://t.me/Vhalen_G)
-[![Discord Badge](https://img.shields.io/badge/-Discord-5865F2?style=flat&logo=Discord&logoColor=white&link=https://discordapp.com/users/688687260148957185)](https://discordapp.com/users/688687260148957185)
-<!-- [![Reddit Badge](https://img.shields.io/badge/-Reddit-FF4500?style=flat&logo=Reddit&logoColor=white&link=https://www.reddit.com/user/Vhalen_G)](https://www.reddit.com/user/Vhalen_G) -->
-<!-- [![Twitter Badge](https://img.shields.io/badge/-Twitter-1DA1F2?style=flat&logo=Twitter&logoColor=white&link=https://twitter.com/vhalen_g?t=SC5QSDTBjJo-RPNxigDvMg&s=09)](https://twitter.com/vhalen_g?t=SC5QSDTBjJo-RPNxigDvMg&s=09) -->
+I build AI agents, computer vision systems, and ERP platforms that have to survive production. I'm a self-taught engineer based in Indonesia. I started in competitive programming, spent years building backend and ERP software, and now work mostly on LLMs, RAG pipelines, and vision models.
 
-<h2> About Me <img src="https://github.com/VhalennnG/VhalennnG/blob/main/images/about.gif" height="29px"> </h2>
-<p> 
-  <img align="right" alt="Onimur's github stats" src="https://github.com/VhalennnG/VhalennnG/blob/main/images/AI.gif" width="50%" />
-  I'm a software engineer based in Indonesia.
-  I'm a 100% self-taught engineer, a fast learner, and a detail-oriented creator. <br/>
-  My passion is to work with extremely talented people 
-  collaborate to make products that would make an immediate impact. <br/> 
-  
-  Besides that, I'm quite interested into :
-  - Cyberpunk digital art.
-  - Mistery and crime movies.
-  - Classical Music.
-  - Cinematography. 
-  - Traveling.
-  
-  Now I’m currently learning about AI. <br/> 
-  
-</p>
+[**Portfolio**](https://vhalentinogamgenora.space) · [LinkedIn](https://www.linkedin.com/in/vhalentino-gamgenora) · [Email](mailto:vhalentinog@gmail.com) · [Telegram](https://t.me/Vhalen_G) · [Discord](https://discord.com/users/688687260148957185) · [LeetCode](https://leetcode.com/u/Vhalen_G)
 
-<br />
+## Selected projects
 
-<!--   
-  <img width="48%" align="right" alt="Onimur's github stats" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vhalennng&layout=compact&border_radius=20&bg_color=0d1117&text_color=c9d1d9&title_color=58a6ff&icon_color=58a6ff&hide_border=true" /> -->
-  
-
-  
-<!-- <h2> My favorite tools and technologies <img src="https://github.com/VhalennnG/VhalennnG/blob/main/images/hello.gif" height="29px" ></h2> -->
-  
-
-## My favorite tools and technologies <img src="https://github.com/VhalennnG/VhalennnG/blob/main/images/tech.gif" height="40px" >
-
-> Tools and technologies that I have worked with and am interested in
 <table>
   <tr>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="icon" width="65" height="65" />
-      <br>C++
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/VhalennnG/arc43">arc43</a></h3>
+      <p>Fills blank PDF, Word, and Excel forms from your own documents, fully offline. Reads scans with Apple Vision OCR, then matches fields with a local LLM, loading models one at a time to fit in 8 GB of RAM.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>llama.cpp</code> <code>HTMX</code></p>
     </td>
-    <td align="center" width="96">
-      <a href="#macropower-tech">
-        <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="65" height="65" />
-      </a>
-      <br>Python
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon" width="65" height="65" />
-      <br>Javascript
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/csharp-icon.svg" alt="icon" width="65" height="65" />
-      <br>C#
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="icon" width="65" height="65" />
-      <br>Typescript
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/java-icon.svg" alt="icon" width="65" height="65" />
-      <br>Java
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/restapi-icon.svg" alt="icon" width="65" height="65" />
-      <br>Rest
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/swift-icon.svg" alt="icon" width="65" height="65" />
-      <br>Swift
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/VhalennnG/liveness-minifasnet">liveness-minifasnet</a></h3>
+      <p>Tells a real face from a printed photo, a phone screen, or a mask. RetinaFace finds every face in the frame, then two MiniFASNet models score each one and the results are combined.</p>
+      <p><code>Python</code> <code>OpenCV</code> <code>ONNX Runtime</code> <code>FastAPI</code></p>
     </td>
   </tr>
   <tr>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/gatsby-icon.svg" alt="icon" width="65" height="65" />
-      <br>Gatsby
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/VhalennnG/iris-recog">iris-recog</a></h3>
+      <p>Iris recognition built from classical signal processing: segment the iris, unwrap it to polar coordinates, encode the texture with Log-Gabor filters, and match codes by Hamming distance.</p>
+      <p><code>Python</code> <code>OpenCV</code> <code>NumPy</code> <code>SciPy</code></p>
     </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/graphql-icon.svg" alt="icon" width="65" height="65" />
-      <br>GraphQL
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="icon" width="65" height="65" />
-      <br>Docker
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="icon" width="65" height="65" />
-      <br>React
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="icon" width="65" height="65" />
-      <br>MySQL
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/redux-icon.svg" alt="icon" width="65" height="65" />
-      <br>Redux
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/webpack-icon.svg" alt="icon" width="65" height="65" />
-      <br>Webpack
-    </td>
-    <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/django-icon.svg" alt="icon" width="65" height="65" />
-      <br>Django
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/VhalennnG/hris-be-orchestrator">HRIS microservices</a></h3>
+      <p>Employee and org-chart platform split into a gateway, <a href="https://github.com/VhalennnG/hris-be-auth">auth</a>, <a href="https://github.com/VhalennnG/hris-be-core">core</a>, and <a href="https://github.com/VhalennnG/hris-fe">web app</a>. RS256 tokens are verified at the gateway, and recursive SQL blocks circular reporting lines.</p>
+      <p><code>Node.js</code> <code>Express</code> <code>PostgreSQL</code> <code>Next.js</code></p>
     </td>
   </tr>
   <tr>
-    <td align="center" width="96"> 
-        <img src="https://user-images.githubusercontent.com/25181517/192108372-f71d70ac-7ae6-4c0d-8395-51d8870c2ef0.png" width="48" height="48" alt="Git" />
-      <br>Git
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/VhalennnG/bonappetit-flow">bonappetit-flow</a></h3>
+      <p>Restaurant order tracking with a C++20 backend and an animated floor plan, where orders move from the queue to the stove to the table. <a href="https://bonappetit-flow.onrender.com/">Try the live demo</a>.</p>
+      <p><code>C++20</code> <code>Drogon</code> <code>React</code> <code>Docker</code></p>
     </td>
-    <td align="center" width="96">
-        <img src="https://user-images.githubusercontent.com/25181517/192108374-8da61ba1-99ec-41d7-80b8-fb2f7c0a4948.png" width="48" height="48" alt="GitHub" />
-      <br>Github
-    </td>
-    <td align="center"  width="96">
-        <img src="https://user-images.githubusercontent.com/25181517/192108376-c675d39b-90f6-4073-bde6-5a9291644657.png" width="48" height="48" alt="GitLab" />
-      <br>GitLab
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=bash" width="48" height="48" alt="Bash" />
-      <br>Bash
-    </td>
-    <td align="center"  width="96">
-        <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML" />
-      <br>HTML
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="css" />
-      <br>CSS
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="tailwind" />
-      <br>Tailwind
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL" />
-      <br>PostgreSQL
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/VhalennnG/newton-gravity-engine">newton-gravity-engine</a></h3>
+      <p>An N-body gravity simulator in the browser. The physics is C++ compiled to WebAssembly with a spatial grid for up to 5,000 particles, drawn in WebGL.</p>
+      <p><code>C++17</code> <code>WebAssembly</code> <code>WebGL</code> <code>Next.js</code></p>
     </td>
   </tr>
- <tr>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=vite" width="48" height="48" alt="Vite" />
-      <br>Vite
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=vue" width="48" height="48" alt="Vue" />
-      <br>Vue
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=next" width="48" height="48" alt="Next" />
-      <br>Next
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=vercel" width="48" height="48" alt="Vercel" />
-      <br>Vercel
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=express" width="48" height="48" alt="Express" />
-      <br>Express
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node" />
-      <br>Node
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=mongodb" width="48" height="48" alt="MongoDB" />
-      <br>MongoDB
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=firebase" width="48" height="48" alt="Firebase" />
-      <br>Firebase
-    </td>
- </tr>
- <tr>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=dart" width="48" height="48" alt="Dart" />
-      <br>Dart
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=flutter" width="48" height="48" alt="Flutter" />
-      <br>Flutter
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=kotlin" width="48" height="48" alt="Kotlin" />
-      <br>Kotlin
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=gradle" width="48" height="48" alt="Gradle" />
-      <br>Gradle
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=godot" width="48" height="48" alt="Godot" />
-      <br>Godot
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=blender" width="48" height="48" alt="Blender" />
-      <br>Blender
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=threejs" width="48" height="48" alt="Three" />
-      <br>Three
-    </td>
-    <td align="center" width="96">
-        <img src="https://skillicons.dev/icons?i=markdown" width="48" height="48" alt="Markdown" />
-      <br>Markdown
-    </td>
- </tr>
 </table>
 
+## In production
 
-## Github stats <img src="https://github.com/VhalennnG/VhalennnG/blob/main/images/stats.gif" height="29px" >
+| When | What | Role |
+| :--- | :--- | :--- |
+| Dec 2025 – Apr 2026 | **Oriskin**: WhatsApp assistant for a multi-branch beauty clinic that answers questions, recommends treatments, and books appointments | Agentic AI engineer |
+| Nov 2024 – Nov 2025 | [**Medibook**](https://www.medital.id/medibook/): clinic management and medical records with HL7 FHIR, plus [**Medital**](https://www.medital.id/), the patient app for booking and consultations | Backend engineer |
+| Nov 2024 – Nov 2025 | **iDempiere**: the core ERP behind both healthcare products | ERP architect and backend developer |
+| Jan 2023 – Jan 2024 | **ERPNext**: finance, procurement, and resource planning | ERP developer |
 
-<details>
-  <summary>Activity Graph 📈</summary>
-  <br/>
-  <img alt="Vhalen_G's Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=VhalennnG&bg_color=000&color=FFB6C1&line=FFF5EE&point=DC143C&area=true&hide_border=true" />
-</details>
+## Stack
 
-<details>
-  <summary>Profile Views 👁️</summary>
-  <br/>
-  <img src="https://komarev.com/ghpvc/?username=VhalennnG&label=PROFILE+VIEWS&style=for-the-badge&color=brightgreen">
-</details>
+**AI and LLMs**
+
+![LangChain](https://img.shields.io/badge/LangChain-24292f?style=flat-square&logo=langchain&logoColor=7FC8FF)
+![LangGraph](https://img.shields.io/badge/LangGraph-24292f?style=flat-square&logo=langgraph&logoColor=7FC8FF)
+![OpenAI SDK](https://img.shields.io/badge/OpenAI%20SDK-24292f?style=flat-square)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-24292f?style=flat-square&logo=huggingface&logoColor=FFD21E)
+![Ollama](https://img.shields.io/badge/Ollama-24292f?style=flat-square&logo=ollama&logoColor=white)
+![llama.cpp](https://img.shields.io/badge/llama.cpp-24292f?style=flat-square)
+![pgvector](https://img.shields.io/badge/pgvector-24292f?style=flat-square)
+![Faster Whisper](https://img.shields.io/badge/Faster%20Whisper-24292f?style=flat-square)
+![n8n](https://img.shields.io/badge/n8n-24292f?style=flat-square&logo=n8n&logoColor=FF91AC)
+
+**Computer vision**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-24292f?style=flat-square&logo=pytorch&logoColor=EE4C2C)
+![OpenCV](https://img.shields.io/badge/OpenCV-24292f?style=flat-square&logo=opencv&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO-24292f?style=flat-square&logo=ultralytics&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-24292f?style=flat-square&logo=mediapipe&logoColor=white)
+![InsightFace](https://img.shields.io/badge/InsightFace-24292f?style=flat-square)
+![ONNX Runtime](https://img.shields.io/badge/ONNX%20Runtime-24292f?style=flat-square&logo=onnx&logoColor=white)
+
+**Backend and ERP**
+
+![Python](https://img.shields.io/badge/Python-24292f?style=flat-square&logo=python&logoColor=FFD43B)
+![FastAPI](https://img.shields.io/badge/FastAPI-24292f?style=flat-square&logo=fastapi&logoColor=009688)
+![Node.js](https://img.shields.io/badge/Node.js-24292f?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
+![Express](https://img.shields.io/badge/Express-24292f?style=flat-square&logo=express&logoColor=white)
+![Java](https://img.shields.io/badge/Java-24292f?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-24292f?style=flat-square&logo=springboot&logoColor=6DB33F)
+![C++](https://img.shields.io/badge/C%2B%2B-24292f?style=flat-square&logo=cplusplus&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-24292f?style=flat-square&logo=dotnet&logoColor=white)
+![iDempiere](https://img.shields.io/badge/iDempiere-24292f?style=flat-square)
+![ERPNext](https://img.shields.io/badge/ERPNext-24292f?style=flat-square&logo=erpnext&logoColor=0089FF)
+
+**Frontend and mobile**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-24292f?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-24292f?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-24292f?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-24292f?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+![Three.js](https://img.shields.io/badge/Three.js-24292f?style=flat-square&logo=threedotjs&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-24292f?style=flat-square&logo=flutter&logoColor=white)
+
+**Data and infrastructure**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-24292f?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-24292f?style=flat-square&logo=mongodb&logoColor=47A248)
+![MySQL](https://img.shields.io/badge/MySQL-24292f?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-24292f?style=flat-square&logo=redis&logoColor=FF4438)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-24292f?style=flat-square&logo=rabbitmq&logoColor=FF6600)
+![Docker](https://img.shields.io/badge/Docker-24292f?style=flat-square&logo=docker&logoColor=6172FF)
+![AWS](https://img.shields.io/badge/AWS-24292f?style=flat-square)
+![NGINX](https://img.shields.io/badge/NGINX-24292f?style=flat-square&logo=nginx&logoColor=009639)
+![Prometheus](https://img.shields.io/badge/Prometheus-24292f?style=flat-square&logo=prometheus&logoColor=E6522C)
+![Grafana](https://img.shields.io/badge/Grafana-24292f?style=flat-square&logo=grafana&logoColor=F46800)
+
+---
+
+Away from the keyboard: cyberpunk art, mystery and crime films, classical music, cinematography, and travel.
+
+![Profile views](https://komarev.com/ghpvc/?username=VhalennnG&label=profile+views&style=flat-square&color=c4206a)
